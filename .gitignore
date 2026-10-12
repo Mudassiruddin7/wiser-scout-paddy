@@ -1,0 +1,23 @@
+# Datasets, trained models and run archives stay on the PC
+scout_*_data/
+scout_*_models/
+results/scout_real_outputs/fullslab/
+results/scout_real_outputs/yolo/
+*.zip
+*.onnx
+*.onnx.data
+*.data
+*.pt
+*.engine
+*.npy
+*.npz
+*.joblib
+*.parquet
+# TiHAN's flight has no stated licence: nothing made from it is shared until TiHAN agrees
+results/scout_tihan_outputs/
+# housekeeping for this PC's folders only
+tools/cleanup_wiser.py
+# editor / runtime caches
+__marimo__/
+__pycache__/
+.ipynb_checkpoints/

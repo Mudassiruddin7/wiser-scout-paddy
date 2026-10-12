@@ -1,0 +1,48 @@
+source,check,result,detail
+1 blast RGB+T,slab has all three layers,PASS,"rgb (3, 128, 128), thermal (2, 32, 32), lidar (2, 32, 32)"
+1 blast RGB+T,present flags match the source,PASS,RGB 100% · thermal 100% · LiDAR 0% of slabs
+1 blast RGB+T,thermal / LiDAR values finite,PASS,checked 530 slabs
+1 blast RGB+T,RGB not blank,PASS,0 near-constant RGB layers
+1 blast RGB+T,labels in range,PASS,"DL1 250, DL2 228, DL3 52"
+1 blast RGB+T,splits present,PASS,"train 370, test 108, val 52"
+1 blast RGB+T,no near-duplicate photo across splits,PASS,"0 near-duplicate pairs, 0 across splits (authors' split kept)"
+2 weedy drone,slab has all three layers,PASS,"rgb (3, 720, 960), thermal (2, 180, 240), lidar (2, 180, 240)"
+2 weedy drone,present flags match the source,PASS,RGB 100% · thermal 0% · LiDAR 0% of slabs
+2 weedy drone,thermal / LiDAR values finite,PASS,checked 734 slabs
+2 weedy drone,RGB not blank,PASS,0 near-constant RGB layers
+2 weedy drone,mask values are 0/1,PASS,"values [0, 1]; weedy fraction mean 31.7%, tiles without weedy rice 0"
+2 weedy drone,splits present,PASS,"train 438, test 148, val 148"
+2 weedy drone,no near-duplicate photo across splits,PASS,"0 near-duplicate pairs, 0 across splits (authors' split kept)"
+2 weedy drone,"GPS inside the Mekong Delta, altitude 5-60 m",PASS,"lat 10.3001-10.3642, lon 105.2619-105.4232, alt 11.9-20.5 m"
+2 weedy drone,test tiles away from training tiles,WARN,148 of 148 test tiles have a training tile centre within 15 m (overlapping ground: test scores may be optimistic)
+3 Paddy Doctor,slab has all three layers,PASS,"rgb (3, 256, 192), thermal (2, 64, 48), lidar (2, 64, 48)"
+3 Paddy Doctor,present flags match the source,PASS,RGB 100% · thermal 0% · LiDAR 0% of slabs
+3 Paddy Doctor,thermal / LiDAR values finite,PASS,checked 2000 slabs
+3 Paddy Doctor,RGB not blank,PASS,0 near-constant RGB layers
+3 Paddy Doctor,labels in range,PASS,"bacterial_leaf_blight 479, bacterial_leaf_streak 380, bacterial_panicle_blight 337, blast 1738, brown_spot 965, dead_heart 1442, downy_mildew 620, hispa 1594, normal 1764, tungro 1088"
+3 Paddy Doctor,splits present,PASS,"train 7296, val 1556, test 1555"
+3 Paddy Doctor,no near-duplicate photo across splits,PASS,"2973 near-duplicate pairs, 0 across splits"
+4 drone LiDAR,slab has all three layers,PASS,"rgb (3, 256, 256), thermal (2, 64, 64), lidar (2, 64, 64)"
+4 drone LiDAR,present flags match the source,PASS,RGB 100% · thermal 0% · LiDAR 100% of slabs
+4 drone LiDAR,thermal / LiDAR values finite,PASS,checked 37 slabs
+4 drone LiDAR,RGB not blank,PASS,0 near-constant RGB layers
+4 drone LiDAR,canopy height plausible,PASS,"canopy height 0.04-14.27 m, median 0.44 m"
+5 rice pests,slab has all three layers,PASS,"rgb (3, 256, 256), thermal (2, 64, 64), lidar (2, 64, 64)"
+5 rice pests,present flags match the source,PASS,RGB 100% · thermal 0% · LiDAR 0% of slabs
+5 rice pests,thermal / LiDAR values finite,PASS,checked 2000 slabs
+5 rice pests,RGB not blank,PASS,0 near-constant RGB layers
+5 rice pests,labels in range,PASS,"asiatic rice borer 498, brown plant hopper 346, paddy stem maggot 89, rice gall midge 217, rice leaf caterpillar 153, rice leaf roller 716, rice leafhopper 244, rice water weevil 414, small brown plant hopper 243, yellow rice borer 236"
+5 rice pests,splits present,PASS,"train 2215, val 471, test 470"
+5 rice pests,no near-duplicate photo across splits,PASS,"649 near-duplicate pairs, 0 across splits"
+6 IIRR field photos,slab has all three layers,PASS,"rgb (3, 256, 256), thermal (2, 64, 64), lidar (2, 64, 64)"
+6 IIRR field photos,present flags match the source,PASS,RGB 100% · thermal 0% · LiDAR 0% of slabs
+6 IIRR field photos,thermal / LiDAR values finite,PASS,checked 2000 slabs
+6 IIRR field photos,RGB not blank,PASS,0 near-constant RGB layers
+6 IIRR field photos,labels in range,PASS,"healthy 1040, n_deficiency 320, blast 800, brown_spot 800, bacterial_leaf_blight 479, false_smut 44"
+6 IIRR field photos,splits present,PASS,"train 2408, val 517, test 514, novel 44"
+6 IIRR field photos,no near-duplicate photo across splits,PASS,"523 near-duplicate pairs, 0 across splits"
+7 Odisha leaves (test only),slab has all three layers,PASS,"rgb (3, 256, 192), thermal (2, 64, 48), lidar (2, 64, 48)"
+7 Odisha leaves (test only),present flags match the source,PASS,RGB 100% · thermal 0% · LiDAR 0% of slabs
+7 Odisha leaves (test only),thermal / LiDAR values finite,PASS,checked 2000 slabs
+7 Odisha leaves (test only),RGB not blank,PASS,0 near-constant RGB layers
+7 Odisha leaves (test only),labels in range,PASS,"bacterial_leaf_blight 1584, bacterial_leaf_streak 0, bacterial_panicle_blight 0, blast 1440, brown_spot 1600, dead_heart 0, downy_mildew 0, hispa 0, normal 0, tungro 1308"

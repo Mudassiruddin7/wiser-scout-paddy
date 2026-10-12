@@ -1,0 +1,155 @@
+{
+  "inputs": {
+    "rgb": "[1,3,384,384] RGB/255 then ImageNet mean/std",
+    "thermal": "[1,2,96,96]",
+    "lidar": "[1,2,96,96] canopy height m, returns per m2 / 300",
+    "present": "[1,3] flags rgb, thermal, lidar"
+  },
+  "output": "probs [1,2,H,W]: other, weedy rice",
+  "problem": "weedy_rice",
+  "trained_on": "weedy-rice drone tiles (RGB layer only)",
+  "gsd_cm_train": 2.4903414953462106,
+  "camera_hfov_deg_train": 61.2,
+  "tile_px": 384,
+  "encoder": "convnext_tiny.dinov3_lvd1689m",
+  "max_abs_error_vs_pytorch": 1.1920928955078125e-07,
+  "stage_windows_dat": {
+    "blast": [
+      [
+        0,
+        20
+      ],
+      [
+        65,
+        80
+      ]
+    ],
+    "brown_spot": [
+      [
+        0,
+        120
+      ]
+    ],
+    "bacterial_leaf_blight": [
+      [
+        45,
+        65
+      ]
+    ],
+    "sheath_blight": [
+      [
+        45,
+        65
+      ]
+    ],
+    "false_smut": [
+      [
+        80,
+        100
+      ]
+    ],
+    "bacterial_panicle_blight": [
+      [
+        65,
+        95
+      ]
+    ],
+    "tungro": [
+      [
+        14,
+        21
+      ]
+    ],
+    "hispa": [
+      [
+        5,
+        35
+      ]
+    ],
+    "dead_heart": [
+      [
+        21,
+        45
+      ]
+    ],
+    "brown plant hopper": [
+      [
+        0,
+        120
+      ]
+    ],
+    "small brown plant hopper": [
+      [
+        0,
+        120
+      ]
+    ],
+    "yellow rice borer": [
+      [
+        21,
+        45
+      ],
+      [
+        65,
+        90
+      ]
+    ],
+    "asiatic rice borer": [
+      [
+        21,
+        45
+      ],
+      [
+        65,
+        90
+      ]
+    ],
+    "rice gall midge": [
+      [
+        21,
+        45
+      ]
+    ],
+    "rice leaf roller": [
+      [
+        21,
+        80
+      ]
+    ],
+    "rice leafhopper": [
+      [
+        21,
+        80
+      ]
+    ],
+    "weedy_rice": [
+      [
+        5,
+        45
+      ]
+    ]
+  },
+  "stage_prior_floor": 0.25,
+  "expected_height_cm_by_dat": {
+    "30": [
+      25.29,
+      57.06
+    ],
+    "60": [
+      67.9,
+      108.0
+    ],
+    "90": [
+      91.31,
+      149.6
+    ],
+    "120": [
+      91.7,
+      183.6
+    ]
+  },
+  "doc_sources": [
+    "02_Project_Documentation/Paddy_Pest_Dat_Details_2026Feb7/pestdetails_dat_6feb26.docx",
+    "02_Project_Documentation/Nitrogen_Water_Stress/Nitrogen and Water stress report.docx"
+  ]
+}

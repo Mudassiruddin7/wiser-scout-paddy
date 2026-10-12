@@ -1,0 +1,9 @@
+part,model,train,validation (best epoch),test,measure,train minus test
+B · 8 diseases,T1 CNN · EfficientNet-B0,1.0,0.9675908803559061,0.9751596877217885,accuracy,0.024840312278211485
+B · 8 diseases,P1 SCOUT-Fusion,0.998,0.9739535860166864,0.9758694109297374,accuracy,0.022130589070262552
+E1 · 10 rice pests,T1 CNN · EfficientNet-B0,0.9935,,0.7617021276595745,accuracy,0.2317978723404256
+E1 · 10 rice pests,P1 SCOUT-Fusion,0.9915,,0.8659574468085106,accuracy,0.12554255319148944
+E2 · biotic vs abiotic,T1 CNN · EfficientNet-B0,0.9995,,0.9319066147859922,accuracy,0.06759338521400782
+E2 · biotic vs abiotic,P1 SCOUT-Fusion,0.998,,0.943579766536965,accuracy,0.05442023346303504
+C · weedy rice,P1 SCOUT-Fusion (segmentation),0.8008510584149001,0.7933690688987572,0.7983689120339877,IoU,0.0024821463809123756
+"C · weedy rice, new flight date",P1 SCOUT-Fusion (segmentation),,,0.7407371956175676,IoU,

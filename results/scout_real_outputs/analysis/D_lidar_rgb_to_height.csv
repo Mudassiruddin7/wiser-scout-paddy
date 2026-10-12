@@ -1,0 +1,4 @@
+predictor of canopy height,R²,MAE m
+RGB CNN (trained),0.326648473739624,0.47343966364860535
+"excess-green index, linear",0.29061042956006555,0.4979763942189117
+constant (mean height),0.0,0.8310356140136719

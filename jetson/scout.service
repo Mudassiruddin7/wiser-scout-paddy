@@ -1,0 +1,20 @@
+# Start SCOUT on boot and restart it if it ever stops. Install:
+#   sudo cp scout.service /etc/systemd/system/ && sudo systemctl daemon-reload && sudo systemctl enable --now scout
+# Logs: journalctl -u scout -f        Edit User, WorkingDirectory, --images and --out for your drone.
+[Unit]
+Description=SCOUT real-time slab pipeline
+After=multi-user.target
+
+[Service]
+User=scout
+WorkingDirectory=/home/scout/scout
+# '+' runs this one line as root: lock the clocks at the current power mode's maximum
+ExecStartPre=+/usr/bin/jetson_clocks
+ExecStart=/usr/bin/python3 scout_pipeline_infer.py run --model scout_real_pipeline_fp16.engine --images /data/live --watch --append --out /data/out/flight
+Restart=on-failure
+RestartSec=3
+# lower priority than the flight controller link and the camera
+Nice=5
+
+[Install]
+WantedBy=multi-user.target

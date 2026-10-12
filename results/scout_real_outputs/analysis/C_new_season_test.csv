@@ -1,0 +1,3 @@
+model,family,trained on,tested on,IoU weedy rice,F1 (Dice),pixel accuracy
+T3 CNN segmentation · ResNet-34 (ImageNet),traditional,285 tiles flown before 2025-01-15,247 tiles flown on 2025-01-15,0.6658288388061419,0.799396460543119,0.7114333869864298
+P1 SCOUT-Fusion (segmentation),proposed,285 tiles flown before 2025-01-15,247 tiles flown on 2025-01-15,0.7407371956175676,0.8510614899048832,0.80227251907145

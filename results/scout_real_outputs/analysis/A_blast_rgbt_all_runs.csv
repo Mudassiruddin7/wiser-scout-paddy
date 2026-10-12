@@ -1,0 +1,46 @@
+model,family,sensors,seed,train_s,condition,accuracy,macro_f1,recall_DL3
+T1 CNN · EfficientNet-B0,traditional,RGB,0,16.6,all sensors,0.7592592592592593,0.7358327946563241,1.0
+T-thermal · small CNN,traditional,thermal,0,6.9,all sensors,0.6574074074074074,0.6216093831605383,0.6364
+T4 early fusion · EfficientNet-B0,traditional,RGB+thermal,0,8.9,all sensors,0.7222222222222222,0.6787381619314393,0.8182
+T4 early fusion · EfficientNet-B0,traditional,RGB+thermal,0,8.9,thermal missing,0.6666666666666666,0.605225248263223,0.5455
+P1 SCOUT-Fusion,proposed,RGB+thermal,0,24.9,all sensors,0.8981481481481481,0.9242698463394726,1.0
+P1 SCOUT-Fusion,proposed,RGB+thermal,0,24.9,thermal missing,0.8981481481481481,0.9243664717348928,1.0
+P1 · visual encoder frozen,ablation,RGB+thermal,0,9.6,all sensors,0.8333333333333334,0.8512006861063465,0.9091
+P1 · visual encoder frozen,ablation,RGB+thermal,0,9.6,thermal missing,0.7962962962962963,0.8041394335511982,0.9091
+T-late fusion · average of T1 + T-thermal,traditional,RGB+thermal,0,0.0,all sensors,0.8055555555555556,0.7688650724068083,0.9091
+T1 CNN · EfficientNet-B0,traditional,RGB,1,9.3,all sensors,0.7314814814814815,0.7035353535353536,0.9091
+T-thermal · small CNN,traditional,thermal,1,3.3,all sensors,0.6944444444444444,0.6710447835767529,0.6364
+T4 early fusion · EfficientNet-B0,traditional,RGB+thermal,1,9.3,all sensors,0.7037037037037037,0.6730624736562391,0.9091
+T4 early fusion · EfficientNet-B0,traditional,RGB+thermal,1,9.3,thermal missing,0.6759259259259259,0.6016899766899767,0.4545
+P1 SCOUT-Fusion,proposed,RGB+thermal,1,13.1,all sensors,0.8703703703703703,0.8725539226438546,1.0
+P1 SCOUT-Fusion,proposed,RGB+thermal,1,13.1,thermal missing,0.8518518518518519,0.8588304093567252,1.0
+P1 · visual encoder frozen,ablation,RGB+thermal,1,8.7,all sensors,0.8611111111111112,0.8730292384077117,0.9091
+P1 · visual encoder frozen,ablation,RGB+thermal,1,8.7,thermal missing,0.8240740740740741,0.8454910007129746,0.9091
+T-late fusion · average of T1 + T-thermal,traditional,RGB+thermal,1,0.0,all sensors,0.7962962962962963,0.7692877492877491,0.8182
+T1 CNN · EfficientNet-B0,traditional,RGB,2,8.3,all sensors,0.7777777777777778,0.7535281974666056,0.9091
+T-thermal · small CNN,traditional,thermal,2,3.0,all sensors,0.7222222222222222,0.7074795391627074,0.7273
+T4 early fusion · EfficientNet-B0,traditional,RGB+thermal,2,8.7,all sensors,0.7222222222222222,0.6716569247286174,0.7273
+T4 early fusion · EfficientNet-B0,traditional,RGB+thermal,2,8.7,thermal missing,0.6296296296296297,0.5531806925668818,0.4545
+P1 SCOUT-Fusion,proposed,RGB+thermal,2,13.6,all sensors,0.9074074074074074,0.91876888647678,0.9091
+P1 SCOUT-Fusion,proposed,RGB+thermal,2,13.6,thermal missing,0.8888888888888888,0.9052701622745861,0.9091
+P1 · visual encoder frozen,ablation,RGB+thermal,2,8.8,all sensors,0.8148148148148148,0.8166105991906782,0.9091
+P1 · visual encoder frozen,ablation,RGB+thermal,2,8.8,thermal missing,0.7962962962962963,0.7949838187702266,0.9091
+T-late fusion · average of T1 + T-thermal,traditional,RGB+thermal,2,0.0,all sensors,0.8055555555555556,0.7827068812020932,0.9091
+T1 CNN · EfficientNet-B0,traditional,RGB,3,8.4,all sensors,0.7592592592592593,0.7462770562770563,0.9091
+T-thermal · small CNN,traditional,thermal,3,3.1,all sensors,0.6574074074074074,0.6330129471143296,0.6364
+T4 early fusion · EfficientNet-B0,traditional,RGB+thermal,3,8.3,all sensors,0.5925925925925926,0.5389528929851511,0.5455
+T4 early fusion · EfficientNet-B0,traditional,RGB+thermal,3,8.3,thermal missing,0.6203703703703703,0.5583229555832295,0.4545
+P1 SCOUT-Fusion,proposed,RGB+thermal,3,12.1,all sensors,0.8981481481481481,0.9241082542053416,1.0
+P1 SCOUT-Fusion,proposed,RGB+thermal,3,12.1,thermal missing,0.8703703703703703,0.9036879432624113,1.0
+P1 · visual encoder frozen,ablation,RGB+thermal,3,8.5,all sensors,0.8148148148148148,0.8166105991906782,0.9091
+P1 · visual encoder frozen,ablation,RGB+thermal,3,8.5,thermal missing,0.7870370370370371,0.8069131777571675,0.9091
+T-late fusion · average of T1 + T-thermal,traditional,RGB+thermal,3,0.0,all sensors,0.7777777777777778,0.7542392248274602,0.8182
+T1 CNN · EfficientNet-B0,traditional,RGB,4,8.2,all sensors,0.7685185185185185,0.7435272262858469,0.9091
+T-thermal · small CNN,traditional,thermal,4,2.9,all sensors,0.7037037037037037,0.6671966037183429,0.6364
+T4 early fusion · EfficientNet-B0,traditional,RGB+thermal,4,8.3,all sensors,0.7870370370370371,0.755134854144755,0.7273
+T4 early fusion · EfficientNet-B0,traditional,RGB+thermal,4,8.3,thermal missing,0.6481481481481481,0.5853549173707276,0.5455
+P1 SCOUT-Fusion,proposed,RGB+thermal,4,12.0,all sensors,0.8611111111111112,0.8746877375909633,1.0
+P1 SCOUT-Fusion,proposed,RGB+thermal,4,12.0,thermal missing,0.8611111111111112,0.8746877375909633,1.0
+P1 · visual encoder frozen,ablation,RGB+thermal,4,8.6,all sensors,0.7962962962962963,0.8034188034188033,0.9091
+P1 · visual encoder frozen,ablation,RGB+thermal,4,8.6,thermal missing,0.7962962962962963,0.8047342995169083,0.9091
+T-late fusion · average of T1 + T-thermal,traditional,RGB+thermal,4,0.0,all sensors,0.8425925925925926,0.8178085451356033,0.9091

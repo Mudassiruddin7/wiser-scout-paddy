@@ -1,0 +1,8 @@
+source,slabs,title,layers filled,view,licence,url
+1 blast RGB+T,530,Rice blast drone plots (RGB + thermal),"rgb, thermal","drone (DJI M300 RTK + Zenmuse H20T), one crop per field plot",CC BY 4.0,https://doi.org/10.6084/m9.figshare.30585938
+2 weedy drone,734,"Weedy-rice drone tiles (RGB, GPS)",rgb,"drone, 12-20 m; tiles 1280x960 stored at 960x720; mask 255 = weedy rice",CC BY 4.0,https://huggingface.co/datasets/Project-AgML/weedy_rice_segmentation
+3 Paddy Doctor,10407,Paddy Doctor field photos (RGB),rgb,ground photos of plants and leaves,see the dataset card (Paddy Doctor / Kaggle terms),https://huggingface.co/datasets/Project-AgML/paddy_disease_classification
+4 drone LiDAR,37,"Drone LiDAR + RGB (VineLiDAR, vineyard)","rgb, lidar",drone LiDAR rasterised at 8 cm (RGB = colour of the highest return); LiDAR layer = canopy height above a local ground surface (m) and returns per m2 / 300,CC BY 4.0,https://huggingface.co/datasets/Voxel51/VineLiDAR
+5 rice pests,3156,Rice pests (close-up photos),rgb,close-up photos of the insects from the web (not field or drone views),CC BY 4.0,https://zenodo.org/records/8418217
+6 IIRR field photos,3483,ICAR-IIRR priorities: field photos,rgb,ground photos of plants and leaves,"CC BY 4.0 (PaddyNet, false smut); Paddy Doctor per its card",https://huggingface.co/datasets/Project-AgML/PaddyNet_LCC_classification ; https://data.mendeley.com/datasets/gpsft4c2zy
+7 Odisha leaves (test only),5932,"Odisha rice leaf disease photos (RGB), test only",rgb,"leaf photos from another state, camera and season",CC BY 4.0,https://huggingface.co/datasets/Project-AgML/rice_leaf_disease_classification_india
