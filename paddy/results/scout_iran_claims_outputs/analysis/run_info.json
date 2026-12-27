@@ -1,0 +1,164 @@
+{
+  "notebook": "09_iran_claims",
+  "finished": "2026-12-22 12:05:07",
+  "minutes_total": 63.9,
+  "mode": "full",
+  "device": "cuda",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "python": "3.13.11",
+  "torch": "2.11.0+cu130",
+  "timm": "1.0.32",
+  "marimo": "0.26.1",
+  "config": {
+    "mendeley_id": "9xg52j8tmw",
+    "mendeley_version": 3,
+    "n_images": 0,
+    "folds": 5,
+    "val_images": 12,
+    "seeds": [
+      7,
+      1007,
+      2007,
+      3007,
+      4007
+    ],
+    "variants": [
+      "C0",
+      "F0R",
+      "G1",
+      "G2",
+      "G3",
+      "F0"
+    ],
+    "workers": 4,
+    "epochs": 60,
+    "patience": 20,
+    "batch": 8,
+    "crop": 384,
+    "lr": 0.0003,
+    "enc_mult": 0.1,
+    "thermal_drop": 0.25,
+    "aux_weight": 0.3,
+    "local_sigma": 12.0,
+    "scout_encoder": "convnext_tiny.dinov3_lvd1689m",
+    "thermal_pretrained_name": "resnet18.a1_in1k",
+    "thermal_pretrained": true,
+    "ransac_px": 15.0,
+    "ecc_iters": 200,
+    "ecc_max_shift_px": 20.0,
+    "ecc_max_scale": 0.1,
+    "stress_offsets": [
+      -6.0,
+      -3.0,
+      3.0
+    ],
+    "plant_min_share": 0.2,
+    "spray_min_px": 20,
+    "spray_weed_share": 0.3,
+    "failure_ratio": 6.0,
+    "overlap_groups": [
+      [
+        2,
+        3
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        17,
+        19
+      ],
+      [
+        38,
+        39
+      ]
+    ],
+    "equivalence_margin": 0.02,
+    "alpha": 0.05,
+    "practical_gain": 0.02,
+    "boot": 4000
+  },
+  "verdict": {
+    "H1": {
+      "difference": 0.0014362342886168888,
+      "90% interval": [
+        -0.018363240302588346,
+        0.017884939384484683
+      ],
+      "margin": 0.02,
+      "equivalent": true
+    },
+    "H1_published_model": {
+      "difference": -0.010137742149863488,
+      "90% interval": [
+        -0.028837855923164932,
+        0.007439141524040419
+      ],
+      "margin": 0.02,
+      "equivalent": false
+    },
+    "H2": {
+      "G2": {
+        "gain": 0.006316732152240212,
+        "95% interval": [
+          -0.01175209585523554,
+          0.02402064517935311
+        ],
+        "Holm p": 0.72225,
+        "measurable": false,
+        "practical": false
+      },
+      "G1": {
+        "gain": 0.006592415127512491,
+        "95% interval": [
+          -0.018493988048467018,
+          0.026586447384603914
+        ],
+        "Holm p": 0.72225,
+        "measurable": false,
+        "practical": false
+      },
+      "G3": {
+        "gain": 0.007116293636683507,
+        "95% interval": [
+          -0.01784029925611541,
+          0.028522998450560905
+        ],
+        "Holm p": 0.72225,
+        "measurable": false,
+        "practical": false
+      }
+    },
+    "H2_bound": {
+      "upper bounds": {
+        "F0R": 0.017884939384484683,
+        "G1": 0.02360612502108192,
+        "G2": 0.020753481687344574,
+        "G3": 0.025189789075376806,
+        "F0": 0.007439141524040419
+      },
+      "no fusion design gains 0.02 or more": false
+    }
+  },
+  "findings": [
+    "[Claim 1, H1] F0R minus C0 = +0.001, 90% interval -0.018 to +0.018, margin \u00b10.02: colour-only is EQUIVALENT to SCOUT-Fusion with scene-relative temperature.",
+    "[Claim 1, published model] F0 minus C0 = -0.010, 90% -0.029 to +0.007: equivalence not shown.",
+    "[Breakdowns] runs with more than 6x the true weed area: C0 0/25, F0 0/25, F0-off 0/25, F0@+3C 0/25, F0@-3C 0/25, F0@-6C 0/25, F0R 0/25, F0R-off 0/25, G1 0/25, G2 0/25, G3 0/25, G3-off 0/25.",
+    "[Claim 2, H2] G2 minus C0: +0.006 (95% -0.012 to +0.024), Holm p 0.722: no measurable gain",
+    "[Claim 2, H2] G1 minus C0: +0.007 (95% -0.018 to +0.027), Holm p 0.722: no measurable gain",
+    "[Claim 2, H2] G3 minus C0: +0.007 (95% -0.018 to +0.029), Holm p 0.722: no measurable gain",
+    "[Claim 2, bound] one-sided 95% upper bounds of the thermal gain: F0R +0.018, G1 +0.024, G2 +0.021, G3 +0.025, F0 +0.007. A gain of 0.02 or more cannot be ruled out for every design.",
+    "[Component] F0 minus F0R (absolute temperature channel): -0.012 (95% -0.029 to +0.003).",
+    "[Component] G1 minus F0R (local contrast channel): +0.005 (95% -0.007 to +0.018).",
+    "[Component] G2 minus G1 (thermal-only training head): -0.000 (95% -0.015 to +0.015).",
+    "[Component] G3 minus G2 (notebook 08 fixes): +0.001 (95% -0.014 to +0.015).",
+    "[Component] F0@-6C minus F0 (whole scene -6 C, published model): -0.000 (95% -0.002 to +0.002).",
+    "[Component] F0@-3C minus F0 (whole scene -3 C, published model): -0.001 (95% -0.002 to +0.001).",
+    "[Component] F0@+3C minus F0 (whole scene +3 C, published model): +0.000 (95% -0.001 to +0.002).",
+    "[Plant information] colour model + thermal minus colour model: AUC +0.004 (95% -0.011 to +0.019).",
+    "[Plant information] colour model + shape + thermal minus colour model + shape: AUC +0.001 (95% -0.005 to +0.007).",
+    "[Plant information] hand colour + shape + thermal minus hand colour + shape: AUC +0.008 (95% +0.000 to +0.016).",
+    "[Plant information] thermal + shape minus thermal only: AUC +0.091 (95% +0.062 to +0.121)."
+  ]
+}

@@ -1,0 +1,7 @@
+Model,Rice IoU,Weed IoU,Mean IoU,Weed F1,Weed plants found,Rice plants called weed
+T1 U-Net CNN · RGB,0.627,0.150 ± 0.037,0.551,0.26,67%,5%
+T2 U-Net CNN · RGB + thermal stacked,0.619,0.150 ± 0.017,0.545,0.261,58%,5%
+T2 U-Net CNN · RGB + thermal stacked · thermal camera off,0.621,0.152 ± 0.026,0.55,0.263,60%,5%
+T3 U-Net CNN · thermal only,0.655,0.183 ± 0.018,0.579,0.309,54%,7%
+P1 SCOUT-Fusion · RGB + thermal,0.659,0.240 ± 0.041,0.597,0.387,69%,2%
+P1 SCOUT-Fusion · RGB + thermal · thermal camera off,0.658,0.239 ± 0.041,0.596,0.385,70%,2%

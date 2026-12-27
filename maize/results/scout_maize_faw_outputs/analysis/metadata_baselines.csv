@@ -1,0 +1,6 @@
+baseline,AUC,note
+capture hour,0.9976146329240791,
+"camera settings (emissivity, reflected and air temperature, humidity, distance)",,constant across photos
+mean absolute leaf temperature,0.655304434978702,
+mean absolute background temperature,0.5328288649461288,
+leaf share of the photo,0.7949987471811576,

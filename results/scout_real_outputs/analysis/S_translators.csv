@@ -1,3 +1,0 @@
-layer,learned from,R² on held-out slabs
-thermal (relative canopy temperature index),"blast plots, drone RGB + thermal",0.1116255521774292
-"LiDAR (canopy height, m)","VineLiDAR, drone RGB + LiDAR",0.2995479702949524

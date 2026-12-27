@@ -1,9 +1,0 @@
-,bacterial_leaf_blight,bacterial_leaf_streak,blast,brown_spot,dead_heart,hispa,normal,tungro
-bacterial_leaf_blight,68,0,1,0,0,0,0,2
-bacterial_leaf_streak,0,50,0,4,0,0,0,0
-blast,0,0,249,1,0,1,0,5
-brown_spot,0,0,3,143,0,0,1,0
-dead_heart,0,0,0,0,216,0,0,0
-hispa,0,0,1,0,0,236,2,1
-normal,0,0,0,1,0,4,256,1
-tungro,3,0,2,1,0,0,0,157

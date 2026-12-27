@@ -1,0 +1,8 @@
+model,params_M,ms_per_image
+T1 U-Net CNN · RGB,24.43,3.48
+T2 U-Net CNN · RGB + thermal stacked,24.44,3.26
+T3 U-Net CNN · thermal only,24.43,3.23
+P1 SCOUT-Fusion · RGB + thermal,28.4,6.05
+P1 without the thermal branch (RGB only),28.16,5.21
+P1 without the alignment correction,28.4,6.33
+P1 with plain averaging instead of gates,28.4,6.01

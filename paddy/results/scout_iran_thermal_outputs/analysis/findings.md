@@ -1,0 +1,21 @@
+# Findings mapped to the review items
+
+- [Abstract, H1] F0 minus C0 = -0.053, 90% interval -0.107 to +0.015, margin ±0.02: equivalence NOT shown.
+- [Discussion, H2] F1 minus C0: +0.007 (95% -0.013 to +0.025), Holm p 1.000: no measurable gain
+- [Discussion, H2] F3 minus C0: +0.010 (95% -0.013 to +0.036), Holm p 1.000: no measurable gain
+- [Discussion, H2] F5 minus C0: +0.005 (95% -0.014 to +0.025), Holm p 1.000: no measurable gain
+- [Discussion, H2] F4 minus C0: +0.000 (95% -0.018 to +0.018), Holm p 1.000: no measurable gain
+- [Discussion, H2] F2 minus C0: -0.001 (95% -0.028 to +0.026), Holm p 1.000: no measurable gain
+- [H2 overall] no pre-registered fix gave a measurable thermal gain on this set.
+- [Abstract, colour side] SCOUT decoder and edge path with the same ResNet-34 encoder: -0.039 weed IoU (95% -0.056 to -0.022).
+- [Abstract, colour side] DINOv3 encoder instead of ResNet-34: +0.114 weed IoU (95% +0.085 to +0.142).
+- [Abstract, colour side] edge path: +0.000 weed IoU (95% -0.019 to +0.022).
+- [Thermal decoding] camera colour-bar decoding instead of hue: +0.001 weed IoU (95% -0.015 to +0.017).
+- [Next experiment, diagnostic] label-assisted instead of label-free alignment: -0.001 weed IoU (95% -0.015 to +0.013).
+- [Introduction, secondary] F0 minus C0, colour-failure photos (33): -0.020 (95% -0.059 to +0.017).
+- [Introduction, secondary] F5 minus C0, colour-failure photos (33): +0.002 (95% -0.026 to +0.024).
+- [Introduction, secondary] D1 minus C0, colour-failure photos (33): -0.004 (95% -0.048 to +0.021).
+- [T3 reference view] T3 minus T1 on a common mask in the colour view: -0.033 (95% -0.060 to -0.006).
+- [Alignment] plant pixels matched within 3 px: fixed 70%, label_assisted 75%, label_free 73%.
+- [Thermal mechanism] weed recall by half-width class, C0: 0.38, 0.45, 0.45, 0.47, 0.32.
+- [Thermal mechanism] weed recall by half-width class, F5: 0.36, 0.44, 0.43, 0.42, 0.31.

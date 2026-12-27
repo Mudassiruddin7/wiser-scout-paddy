@@ -1,0 +1,55 @@
+{
+  "thermal_signal": {
+    "AUC": 0.9969531445752944,
+    "95%": [
+      0.9927271949573452,
+      0.9995322961149394
+    ],
+    "shown": true
+  },
+  "thermal_gain": {
+    "AUC difference": -0.0020806815334503126,
+    "95%": [
+      -0.007589312672699816,
+      0.0027329525649838035
+    ],
+    "shown": false
+  },
+  "shortcut": {
+    "colour": {
+      "day detector AUC": 0.5947211579395487,
+      "day 95% high": 0.6676835868212023,
+      "background-only AUC": 0.9828975194186921,
+      "background 95% high": 0.994578912040916,
+      "FAW result interpretable as pest detection": false
+    },
+    "thermal": {
+      "day detector AUC": 0.6684262806868171,
+      "day 95% high": 0.7477312551333126,
+      "background-only AUC": 0.9923507892758707,
+      "background 95% high": 0.998148522634187,
+      "FAW result interpretable as pest detection": false
+    },
+    "fusion": {
+      "day detector AUC": 0.6268624946785866,
+      "day 95% high": 0.6983541785438141,
+      "background-only AUC": 0.9826990729140567,
+      "background 95% high": 0.9945198282856299,
+      "FAW result interpretable as pest detection": false
+    }
+  },
+  "metadata_baselines": {
+    "capture hour": 0.9976146329240791,
+    "camera settings (emissivity, reflected and air temperature, humidity, distance)": NaN,
+    "mean absolute leaf temperature": 0.655304434978702,
+    "mean absolute background temperature": 0.5328288649461288,
+    "leaf share of the photo": 0.7949987471811576
+  },
+  "gpu": {
+    "mean_util_pct": 97.94029850746269,
+    "median_util_pct": 100.0,
+    "mean_util_pct_when_busy": 99.42424242424242,
+    "peak_mem_GB": 61.9951171875,
+    "samples": 335
+  }
+}

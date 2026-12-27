@@ -1,0 +1,9 @@
+features,plant AUC (weed vs rice),plants,weed plants
+colour model,0.9373438613036892,720,187
+colour model + thermal,0.9416981870353462,720,187
+colour model + shape,0.9581723871537358,720,187
+colour model + shape + thermal,0.9593261831425389,720,187
+hand colour + shape,0.9358389100139459,720,187
+hand colour + shape + thermal,0.9437850528237902,720,187
+thermal + shape,0.9381866340259454,720,187
+thermal only,0.847016684893299,720,187

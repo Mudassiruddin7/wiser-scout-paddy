@@ -1,0 +1,9 @@
+check,value
+image pairs,100
+image size (W x H),594 x 385
+water / soil pixels,78.8%
+rice pixels,19.8%
+weed pixels,1.4%
+images with weed,99
+numbered plants per image (median),7.0
+"thermal range per image (median, deg C)",31.0 - 41.0

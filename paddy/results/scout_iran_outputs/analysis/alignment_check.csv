@@ -1,0 +1,3 @@
+correction,visible plant px with thermal plant within 0 px,visible plant px with thermal plant within 3 px,visible plant px with thermal plant within 6 px,visible plant px with thermal plant within 10 px,homography (all images)
+none,0.5109574537637491,0.7111794073530782,0.8266986595795118,0.903609662326529,identity
+fixed rig correction,0.5275563710584207,0.7334293421481913,0.8463041401199098,0.9175788839848971,"[[ 9.9040e-01, 1.2600e-02, 5.2280e-01], [-3.8000e-03, 9.7440e-01,-2.2962e+00], [ 0.0000e+00,-1.0000e-04, 1.0000e+00]]"

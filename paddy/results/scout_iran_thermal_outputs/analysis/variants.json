@@ -1,0 +1,113 @@
+{
+  "C0": [
+    "colour only (A1)",
+    "scout",
+    "fixed",
+    0.0,
+    {
+      "use_thermal": false
+    }
+  ],
+  "F0": [
+    "P1 as published",
+    "scout",
+    "fixed",
+    0.25,
+    {}
+  ],
+  "F1": [
+    "no camera dropout",
+    "scout",
+    "fixed",
+    0.0,
+    {}
+  ],
+  "F2": [
+    "label-free per-pair alignment",
+    "scout",
+    "label_free",
+    0.25,
+    {}
+  ],
+  "F3": [
+    "pretrained thermal encoder",
+    "scout",
+    "fixed",
+    0.25,
+    {
+      "thermal_encoder": "pretrained"
+    }
+  ],
+  "F4": [
+    "thermal in the edge path",
+    "scout",
+    "fixed",
+    0.25,
+    {
+      "thermal_edge": true
+    }
+  ],
+  "F5": [
+    "F1 + F2 + F3 + F4",
+    "scout",
+    "label_free",
+    0.0,
+    {
+      "thermal_encoder": "pretrained",
+      "thermal_edge": true
+    }
+  ],
+  "D1": [
+    "F5, label-assisted alignment (diagnostic)",
+    "scout",
+    "label_assisted",
+    0.0,
+    {
+      "thermal_encoder": "pretrained",
+      "thermal_edge": true
+    }
+  ],
+  "F6": [
+    "F5, camera colour-bar decoding",
+    "scout",
+    "bar_label_free",
+    0.0,
+    {
+      "thermal_encoder": "pretrained",
+      "thermal_edge": true
+    }
+  ],
+  "T1": [
+    "traditional U-Net, colour",
+    "unet_rgb",
+    "fixed",
+    0.0,
+    {}
+  ],
+  "C1": [
+    "colour only, ResNet-34 encoder",
+    "scout_r34",
+    "fixed",
+    0.0,
+    {
+      "use_thermal": false
+    }
+  ],
+  "C2": [
+    "colour only, no edge path",
+    "scout",
+    "fixed",
+    0.0,
+    {
+      "use_thermal": false,
+      "edge_path": false
+    }
+  ],
+  "T3": [
+    "traditional U-Net, thermal only (thermal view)",
+    "unet_th",
+    "thermal_view",
+    0.0,
+    {}
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "C0": [
+    "colour only",
+    "fixed",
+    0.0,
+    {
+      "use_thermal": false
+    },
+    "rel"
+  ],
+  "F0R": [
+    "published design, scene-relative temperature only",
+    "fixed",
+    0.25,
+    {},
+    "rel"
+  ],
+  "G1": [
+    "F0R + local temperature contrast",
+    "fixed",
+    0.25,
+    {},
+    "rel_local"
+  ],
+  "G2": [
+    "G1 + thermal-only training head",
+    "fixed",
+    0.25,
+    {
+      "aux_thermal": true
+    },
+    "rel_local"
+  ],
+  "G3": [
+    "G2 + no dropout, pretrained thermal encoder, thermal edge path, label-free alignment",
+    "label_free",
+    0.0,
+    {
+      "aux_thermal": true,
+      "thermal_encoder": "pretrained",
+      "thermal_edge": true
+    },
+    "rel_local"
+  ],
+  "F0": [
+    "SCOUT-Fusion as published (relative + absolute temperature)",
+    "fixed",
+    0.25,
+    {},
+    "abs"
+  ]
+}

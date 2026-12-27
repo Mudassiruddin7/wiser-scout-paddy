@@ -1,0 +1,28 @@
+{
+  "inputs": {
+    "rgb": "[1,3,416,608] RGB/255 then ImageNet mean/std (pad the 594x385 image)",
+    "thermal": "[1,2,416,608] thermal in the visible frame: (T - image median)/3, (T - 35)/5, deg C",
+    "present": "[1,2] flags rgb, thermal (0 = thermal camera off)"
+  },
+  "output": "probs [1,3,H,W]: water/soil, rice, weed",
+  "homography_thermal_to_visible": [
+    [
+      0.9197196010744514,
+      0.03540889540128082,
+      2.836232596303998
+    ],
+    [
+      0.006658494002215252,
+      0.9330273982946907,
+      -1.803693510290451
+    ],
+    [
+      -0.00016277422196282914,
+      6.569463177094202e-05,
+      0.9999999999999999
+    ]
+  ],
+  "trained_on": "Visible-thermal database of rice field (Mendeley 9xg52j8tmw), fold 1 training images",
+  "encoder": "convnext_tiny.dinov3_lvd1689m",
+  "max_abs_error_vs_pytorch": 5.364418029785156e-07
+}

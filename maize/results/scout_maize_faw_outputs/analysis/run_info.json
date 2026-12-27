@@ -1,0 +1,138 @@
+{
+  "notebook": "10_maize_faw_thermal",
+  "finished": "2026-12-27 10:05:09",
+  "minutes_total": 28.6,
+  "mode": "full",
+  "device": "cuda",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "python": "3.13.11",
+  "torch": "2.11.0+cu130",
+  "timm": "1.0.32",
+  "marimo": "0.26.1",
+  "config": {
+    "figshare_article": 28388018,
+    "figshare_file": 52260368,
+    "n_per_class": 0,
+    "folds": 5,
+    "val_share": 0.15,
+    "burst_gap_s": 20,
+    "seeds": [
+      7,
+      1007,
+      2007,
+      3007,
+      4007
+    ],
+    "day_seeds": [
+      7,
+      1007,
+      2007
+    ],
+    "modalities": [
+      "colour",
+      "thermal",
+      "fusion"
+    ],
+    "scopes": [
+      "full",
+      "leaf",
+      "background"
+    ],
+    "workers": 8,
+    "epochs": 40,
+    "patience": 10,
+    "batch": 32,
+    "size": [
+      256,
+      320
+    ],
+    "lr": 0.0003,
+    "enc_mult": 0.1,
+    "weight_decay": 0.05,
+    "label_smoothing": 0.05,
+    "colour_encoder": "convnext_tiny.dinov3_lvd1689m",
+    "thermal_encoder": "resnet18.a1_in1k",
+    "pretrained": true,
+    "emissivity": 0.95,
+    "local_sigma": 8.0,
+    "ecc_iters": 100,
+    "ecc_max_shift_px": 15.0,
+    "ecc_max_scale": 0.1,
+    "shortcut_auc": 0.75,
+    "alpha": 0.05,
+    "boot": 3000,
+    "gpu_poll_s": 5
+  },
+  "verdict": {
+    "thermal_signal": {
+      "AUC": 0.9969531445752944,
+      "95%": [
+        0.9927271949573452,
+        0.9995322961149394
+      ],
+      "shown": true
+    },
+    "thermal_gain": {
+      "AUC difference": -0.0020806815334503126,
+      "95%": [
+        -0.007589312672699816,
+        0.0027329525649838035
+      ],
+      "shown": false
+    },
+    "shortcut": {
+      "colour": {
+        "day detector AUC": 0.5947211579395487,
+        "day 95% high": 0.6676835868212023,
+        "background-only AUC": 0.9828975194186921,
+        "background 95% high": 0.994578912040916,
+        "FAW result interpretable as pest detection": false
+      },
+      "thermal": {
+        "day detector AUC": 0.6684262806868171,
+        "day 95% high": 0.7477312551333126,
+        "background-only AUC": 0.9923507892758707,
+        "background 95% high": 0.998148522634187,
+        "FAW result interpretable as pest detection": false
+      },
+      "fusion": {
+        "day detector AUC": 0.6268624946785866,
+        "day 95% high": 0.6983541785438141,
+        "background-only AUC": 0.9826990729140567,
+        "background 95% high": 0.9945198282856299,
+        "FAW result interpretable as pest detection": false
+      }
+    },
+    "metadata_baselines": {
+      "capture hour": 0.9976146329240791,
+      "camera settings (emissivity, reflected and air temperature, humidity, distance)": NaN,
+      "mean absolute leaf temperature": 0.655304434978702,
+      "mean absolute background temperature": 0.5328288649461288,
+      "leaf share of the photo": 0.7949987471811576
+    },
+    "gpu": {
+      "mean_util_pct": 97.94029850746269,
+      "median_util_pct": 100.0,
+      "mean_util_pct_when_busy": 99.42424242424242,
+      "peak_mem_GB": 61.9951171875,
+      "samples": 335
+    }
+  },
+  "findings": [
+    "[FAW, full] colour AUC 0.995 (0.988 to 1.000); thermal AUC 0.997 (0.993 to 1.000); fusion AUC 0.993 (0.985 to 0.999)",
+    "[FAW, leaf] colour AUC 0.992 (0.983 to 0.998); thermal AUC 0.996 (0.992 to 0.999); fusion AUC 0.989 (0.978 to 0.997)",
+    "[FAW, background] colour AUC 0.983 (0.967 to 0.995); thermal AUC 0.992 (0.984 to 0.998); fusion AUC 0.983 (0.965 to 0.995)",
+    "[day detector, full] colour AUC 0.595 (0.521 to 0.668); thermal AUC 0.668 (0.592 to 0.748); fusion AUC 0.627 (0.557 to 0.698)",
+    "[Thermal signal] thermal-only AUC 0.997, 95% 0.993 to 1.000: above chance.",
+    "[Thermal gain] fusion minus colour -0.002, 95% -0.008 to +0.003: no gain shown.",
+    "[Shortcut check, colour] day detector AUC 0.595, background-only AUC 0.983: confounded (an upper bound reaches 0.75); cannot be attributed to the insect.",
+    "[Shortcut check, thermal] day detector AUC 0.668, background-only AUC 0.992: confounded (an upper bound reaches 0.75); cannot be attributed to the insect.",
+    "[Shortcut check, fusion] day detector AUC 0.627, background-only AUC 0.983: confounded (an upper bound reaches 0.75); cannot be attributed to the insect.",
+    "[Metadata baseline] capture hour: AUC 0.998",
+    "[Metadata baseline] camera settings (emissivity, reflected and air temperature, humidity, distance): constant across photos",
+    "[Metadata baseline] mean absolute leaf temperature: AUC 0.655",
+    "[Metadata baseline] mean absolute background temperature: AUC 0.533",
+    "[Metadata baseline] leaf share of the photo: AUC 0.795",
+    "[GPU] mean utilisation 98% over 335 samples (99% while busy), peak memory 62.0 GB."
+  ]
+}

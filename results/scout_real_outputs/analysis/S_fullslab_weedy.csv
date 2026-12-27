@@ -1,4 +1,0 @@
-P1 trained on,layers fed at test,IoU weedy rice
-RGB only (part C),RGB,0.7983689120339877
-RGB + synthetic thermal + synthetic LiDAR,RGB + thermal + LiDAR,0.8025055244633242
-RGB + synthetic thermal + synthetic LiDAR,"RGB (thermal, LiDAR off)",0.7847835223123856

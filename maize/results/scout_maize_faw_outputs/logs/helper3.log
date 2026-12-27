@@ -1,0 +1,62 @@
+Warning: Configuration field ai.open_ai_compatible from /home/marimo/.config/marimo/marimo.toml is deprecated. the OpenAI-compatible config (deprecated, use custom_providers)
+
+Warning: Configuration field ai.open_ai_compatible from /marimo/pyproject.toml is deprecated. the OpenAI-compatible config (deprecated, use custom_providers)
+
+Warning: Environment variable _MARIMO_CONFIG_OVERLOAD_RUNTIME_AUTO_INSTANTIATE is deprecated and will be removed in marimo 1.0. Use MARIMO_RUNTIME_AUTO_INSTANTIATE instead.
+
+Warning: Environment variable MARIMO_SKIP_UPDATE_CHECK is deprecated and will be removed in marimo 1.0. Use MARIMO_SERVER_SKIP_UPDATE_CHECK instead.
+
+Warning: Environment variable _MARIMO_CONFIG_OVERLOAD_RUNTIME_AUTO_INSTANTIATE is deprecated and will be removed in marimo 1.0. Use MARIMO_RUNTIME_AUTO_INSTANTIATE instead.
+
+Warning: Environment variable MARIMO_SKIP_UPDATE_CHECK is deprecated and will be removed in marimo 1.0. Use MARIMO_SERVER_SKIP_UPDATE_CHECK instead.
+
+Warning: Environment variable _MARIMO_CONFIG_OVERLOAD_RUNTIME_AUTO_INSTANTIATE is deprecated and will be removed in marimo 1.0. Use MARIMO_RUNTIME_AUTO_INSTANTIATE instead.
+
+Warning: Environment variable MARIMO_SKIP_UPDATE_CHECK is deprecated and will be removed in marimo 1.0. Use MARIMO_SERVER_SKIP_UPDATE_CHECK instead.
+
+Warning: Environment variable _MARIMO_CONFIG_OVERLOAD_RUNTIME_AUTO_INSTANTIATE is deprecated and will be removed in marimo 1.0. Use MARIMO_RUNTIME_AUTO_INSTANTIATE instead.
+
+Warning: Environment variable MARIMO_SKIP_UPDATE_CHECK is deprecated and will be removed in marimo 1.0. Use MARIMO_SERVER_SKIP_UPDATE_CHECK instead.
+
+Warning: Environment variable _MARIMO_CONFIG_OVERLOAD_RUNTIME_AUTO_INSTANTIATE is deprecated and will be removed in marimo 1.0. Use MARIMO_RUNTIME_AUTO_INSTANTIATE instead.
+
+Warning: Environment variable MARIMO_SKIP_UPDATE_CHECK is deprecated and will be removed in marimo 1.0. Use MARIMO_SERVER_SKIP_UPDATE_CHECK instead.
+
+179 capture bursts; fold sizes [129, 123, 125, 128, 127]; day detector: 307 healthy photos, days ['2023-11-09', '2023-11-11']
+faw full colour seed 7 fold 3
+/marimo/notebook.py:541: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  y_all = torch.as_tensor(labels, device=DEVICE)
+faw full colour seed 2007 fold 4
+faw full colour seed 3007 fold 5
+faw full thermal seed 7 fold 3
+faw full thermal seed 1007 fold 4
+faw full thermal seed 3007 fold 3
+faw full fusion seed 7 fold 1
+faw full fusion seed 1007 fold 4
+faw full fusion seed 2007 fold 5
+day full colour seed 7 fold 1
+day full colour seed 2007 fold 2
+day full thermal seed 2007 fold 1
+day full fusion seed 7 fold 3
+day full fusion seed 2007 fold 2
+faw leaf colour seed 7 fold 4
+faw leaf colour seed 1007 fold 4
+faw leaf colour seed 2007 fold 5
+faw leaf thermal seed 7 fold 1
+faw leaf thermal seed 7 fold 4
+faw leaf thermal seed 1007 fold 5
+faw leaf thermal seed 3007 fold 3
+faw leaf thermal seed 4007 fold 3
+faw leaf fusion seed 7 fold 5
+faw leaf fusion seed 2007 fold 3
+faw background colour seed 7 fold 4
+faw background colour seed 2007 fold 3
+faw background colour seed 3007 fold 5
+faw background thermal seed 7 fold 3
+faw background thermal seed 7 fold 5
+faw background thermal seed 2007 fold 2
+faw background thermal seed 3007 fold 5
+faw background fusion seed 7 fold 3
+faw background fusion seed 1007 fold 4
+faw background fusion seed 2007 fold 4
+faw background fusion seed 4007 fold 1

@@ -1,0 +1,100 @@
+Warning: Configuration field ai.open_ai_compatible from /home/marimo/.config/marimo/marimo.toml is deprecated. the OpenAI-compatible config (deprecated, use custom_providers)
+
+Warning: Configuration field ai.open_ai_compatible from /marimo/pyproject.toml is deprecated. the OpenAI-compatible config (deprecated, use custom_providers)
+
+Warning: Environment variable _MARIMO_CONFIG_OVERLOAD_RUNTIME_AUTO_INSTANTIATE is deprecated and will be removed in marimo 1.0. Use MARIMO_RUNTIME_AUTO_INSTANTIATE instead.
+
+Warning: Environment variable MARIMO_SKIP_UPDATE_CHECK is deprecated and will be removed in marimo 1.0. Use MARIMO_SERVER_SKIP_UPDATE_CHECK instead.
+
+Warning: Environment variable _MARIMO_CONFIG_OVERLOAD_RUNTIME_AUTO_INSTANTIATE is deprecated and will be removed in marimo 1.0. Use MARIMO_RUNTIME_AUTO_INSTANTIATE instead.
+
+Warning: Environment variable MARIMO_SKIP_UPDATE_CHECK is deprecated and will be removed in marimo 1.0. Use MARIMO_SERVER_SKIP_UPDATE_CHECK instead.
+
+Warning: Environment variable _MARIMO_CONFIG_OVERLOAD_RUNTIME_AUTO_INSTANTIATE is deprecated and will be removed in marimo 1.0. Use MARIMO_RUNTIME_AUTO_INSTANTIATE instead.
+
+Warning: Environment variable MARIMO_SKIP_UPDATE_CHECK is deprecated and will be removed in marimo 1.0. Use MARIMO_SERVER_SKIP_UPDATE_CHECK instead.
+
+Warning: Environment variable _MARIMO_CONFIG_OVERLOAD_RUNTIME_AUTO_INSTANTIATE is deprecated and will be removed in marimo 1.0. Use MARIMO_RUNTIME_AUTO_INSTANTIATE instead.
+
+Warning: Environment variable MARIMO_SKIP_UPDATE_CHECK is deprecated and will be removed in marimo 1.0. Use MARIMO_SERVER_SKIP_UPDATE_CHECK instead.
+
+Warning: Environment variable _MARIMO_CONFIG_OVERLOAD_RUNTIME_AUTO_INSTANTIATE is deprecated and will be removed in marimo 1.0. Use MARIMO_RUNTIME_AUTO_INSTANTIATE instead.
+
+Warning: Environment variable MARIMO_SKIP_UPDATE_CHECK is deprecated and will be removed in marimo 1.0. Use MARIMO_SERVER_SKIP_UPDATE_CHECK instead.
+
+C0 (colour only) seed 7 fold 2
+    best epoch 20/40, val plant mIoU 0.445 (93s)
+C0 (colour only) seed 1007 fold 2
+    best epoch 18/38, val plant mIoU 0.440 (71s)
+C0 (colour only) seed 1007 fold 4
+    best epoch 22/42, val plant mIoU 0.435 (77s)
+C0 (colour only) seed 2007 fold 3
+    best epoch 12/32, val plant mIoU 0.442 (59s)
+C0 (colour only) seed 3007 fold 2
+    best epoch 11/31, val plant mIoU 0.422 (57s)
+C0 (colour only) seed 3007 fold 5
+    best epoch 22/42, val plant mIoU 0.444 (76s)
+C0 (colour only) seed 4007 fold 4
+    best epoch 25/45, val plant mIoU 0.413 (81s)
+F0R (published design, scene-relative temperature only) seed 7 fold 2
+    best epoch 24/44, val plant mIoU 0.445 (94s)
+F0R (published design, scene-relative temperature only) seed 1007 fold 2
+    best epoch 18/38, val plant mIoU 0.443 (80s)
+F0R (published design, scene-relative temperature only) seed 1007 fold 5
+    best epoch 30/50, val plant mIoU 0.431 (104s)
+F0R (published design, scene-relative temperature only) seed 2007 fold 5
+    best epoch 24/44, val plant mIoU 0.435 (92s)
+F0R (published design, scene-relative temperature only) seed 3007 fold 3
+    best epoch 21/41, val plant mIoU 0.439 (86s)
+F0R (published design, scene-relative temperature only) seed 4007 fold 2
+    best epoch 17/37, val plant mIoU 0.434 (78s)
+F0R (published design, scene-relative temperature only) seed 4007 fold 5
+    best epoch 12/32, val plant mIoU 0.454 (65s)
+G1 (F0R + local temperature contrast) seed 7 fold 3
+    best epoch 15/35, val plant mIoU 0.434 (74s)
+G1 (F0R + local temperature contrast) seed 1007 fold 2
+    best epoch 33/53, val plant mIoU 0.442 (110s)
+G1 (F0R + local temperature contrast) seed 2007 fold 1
+    best epoch 27/47, val plant mIoU 0.501 (97s)
+G1 (F0R + local temperature contrast) seed 2007 fold 5
+    best epoch 29/49, val plant mIoU 0.447 (106s)
+G1 (F0R + local temperature contrast) seed 3007 fold 3
+    best epoch 16/36, val plant mIoU 0.436 (74s)
+G1 (F0R + local temperature contrast) seed 4007 fold 2
+    best epoch 30/50, val plant mIoU 0.439 (104s)
+G2 (G1 + thermal-only training head) seed 7 fold 2
+    best epoch 28/48, val plant mIoU 0.438 (104s)
+G2 (G1 + thermal-only training head) seed 1007 fold 1
+    best epoch 17/37, val plant mIoU 0.495 (79s)
+G2 (G1 + thermal-only training head) seed 1007 fold 5
+    best epoch 20/40, val plant mIoU 0.437 (87s)
+G2 (G1 + thermal-only training head) seed 2007 fold 3
+    best epoch 22/42, val plant mIoU 0.442 (91s)
+G2 (G1 + thermal-only training head) seed 3007 fold 2
+    best epoch 31/51, val plant mIoU 0.420 (109s)
+G2 (G1 + thermal-only training head) seed 4007 fold 2
+    best epoch 33/53, val plant mIoU 0.449 (114s)
+G3 (G2 + no dropout, pretrained thermal encoder, thermal edge path, label-free alignment) seed 7 fold 1
+    best epoch 29/49, val plant mIoU 0.481 (123s)
+G3 (G2 + no dropout, pretrained thermal encoder, thermal edge path, label-free alignment) seed 1007 fold 1
+    best epoch 29/49, val plant mIoU 0.499 (123s)
+G3 (G2 + no dropout, pretrained thermal encoder, thermal edge path, label-free alignment) seed 1007 fold 5
+    best epoch 33/53, val plant mIoU 0.421 (133s)
+G3 (G2 + no dropout, pretrained thermal encoder, thermal edge path, label-free alignment) seed 2007 fold 5
+    best epoch 32/52, val plant mIoU 0.427 (131s)
+G3 (G2 + no dropout, pretrained thermal encoder, thermal edge path, label-free alignment) seed 3007 fold 4
+    best epoch 20/40, val plant mIoU 0.429 (100s)
+G3 (G2 + no dropout, pretrained thermal encoder, thermal edge path, label-free alignment) seed 4007 fold 3
+    best epoch 30/50, val plant mIoU 0.430 (124s)
+F0 (SCOUT-Fusion as published (relative + absolute temperature)) seed 7 fold 2
+    best epoch 19/39, val plant mIoU 0.431 (81s)
+F0 (SCOUT-Fusion as published (relative + absolute temperature)) seed 1007 fold 2
+    best epoch 23/43, val plant mIoU 0.450 (90s)
+F0 (SCOUT-Fusion as published (relative + absolute temperature)) seed 2007 fold 1
+    best epoch 34/54, val plant mIoU 0.492 (112s)
+F0 (SCOUT-Fusion as published (relative + absolute temperature)) seed 2007 fold 5
+    best epoch 24/44, val plant mIoU 0.447 (94s)
+F0 (SCOUT-Fusion as published (relative + absolute temperature)) seed 3007 fold 4
+    best epoch 21/41, val plant mIoU 0.436 (85s)
+F0 (SCOUT-Fusion as published (relative + absolute temperature)) seed 4007 fold 3
+    best epoch 13/33, val plant mIoU 0.432 (69s)

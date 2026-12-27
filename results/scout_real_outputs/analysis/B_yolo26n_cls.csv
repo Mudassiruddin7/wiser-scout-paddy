@@ -1,2 +1,0 @@
-model,family,accuracy,acc_ci_low,acc_ci_high,macro_f1,params_M,ms_per_photo,train_s,F1 bacterial_leaf_blight,F1 bacterial_leaf_streak,F1 blast,F1 brown_spot,F1 dead_heart,F1 hispa,F1 normal,F1 tungro
-T2 YOLO26n-cls,traditional,0.9737402413058907,0.9645138382911682,0.9815471768379211,0.9733666143168845,1.541352,34.3857731000071,250.4,0.9857,0.9615,0.9615,0.9622,1.0,0.977,0.9696,0.9693

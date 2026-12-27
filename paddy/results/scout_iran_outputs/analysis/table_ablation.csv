@@ -1,0 +1,5 @@
+model,IoU rice,IoU weed,mIoU (3 classes),Weed IoU change vs P1,Mean IoU change vs P1
+P1 SCOUT-Fusion · RGB + thermal,0.659,0.24,0.597,0.0,0.0
+P1 without the thermal branch (RGB only),0.668,0.238,0.6,-0.002,0.003
+P1 without the alignment correction,0.669,0.242,0.602,0.002,0.005
+P1 with plain averaging instead of gates,0.661,0.222,0.593,-0.018,-0.004

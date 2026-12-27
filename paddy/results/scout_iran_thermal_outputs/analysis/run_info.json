@@ -1,0 +1,188 @@
+{
+  "notebook": "08_iran_thermal_gain",
+  "finished": "2026-12-22 09:47:16",
+  "minutes_total": 173.0,
+  "mode": "full",
+  "device": "cuda",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "python": "3.13.11",
+  "torch": "2.11.0+cu130",
+  "timm": "1.0.32",
+  "marimo": "0.26.1",
+  "config": {
+    "mendeley_id": "9xg52j8tmw",
+    "mendeley_version": 3,
+    "n_images": 0,
+    "folds": 5,
+    "val_images": 12,
+    "seeds": [
+      7,
+      1007,
+      2007
+    ],
+    "variants": [
+      "C0",
+      "F0",
+      "F5",
+      "F1",
+      "F2",
+      "F3",
+      "F4",
+      "T1",
+      "C1",
+      "C2",
+      "T3",
+      "D1",
+      "F6"
+    ],
+    "epochs": 60,
+    "patience": 20,
+    "batch": 8,
+    "crop": 384,
+    "lr": 0.0003,
+    "enc_mult": 0.1,
+    "thermal_drop": 0.25,
+    "scout_encoder": "convnext_tiny.dinov3_lvd1689m",
+    "resnet34": "resnet34.a1_in1k",
+    "resnet34_pretrained": true,
+    "thermal_pretrained_name": "resnet18.a1_in1k",
+    "thermal_pretrained": true,
+    "ransac_px": 15.0,
+    "ecc_iters": 200,
+    "ecc_max_shift_px": 20.0,
+    "ecc_max_scale": 0.1,
+    "bar_rows": [
+      40,
+      302
+    ],
+    "bar_cols": [
+      610,
+      622
+    ],
+    "width_edges": [
+      0,
+      1.5,
+      2.5,
+      3.5,
+      5,
+      1000000000.0
+    ],
+    "plant_min_share": 0.2,
+    "spray_min_px": 20,
+    "spray_weed_share": 0.3,
+    "overlap_groups": [
+      [
+        2,
+        3
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        17,
+        19
+      ],
+      [
+        38,
+        39
+      ]
+    ],
+    "equivalence_margin": 0.02,
+    "alpha": 0.05,
+    "practical_gain": 0.02,
+    "colour_failure_share": 0.3333333333333333,
+    "boot": 4000
+  },
+  "verdict": {
+    "H1": {
+      "difference": -0.05261215343252976,
+      "90% interval": [
+        -0.10657763533912062,
+        0.014632319508661784
+      ],
+      "margin": 0.02,
+      "equivalent": false
+    },
+    "H2": {
+      "F1": {
+        "gain": 0.007284633543578278,
+        "95% interval": [
+          -0.013120616228500902,
+          0.024823034033620857
+        ],
+        "Holm p": 1.0,
+        "measurable": false,
+        "practical": false
+      },
+      "F3": {
+        "gain": 0.009907542220750354,
+        "95% interval": [
+          -0.012772471420462492,
+          0.03592438633505758
+        ],
+        "Holm p": 1.0,
+        "measurable": false,
+        "practical": false
+      },
+      "F5": {
+        "gain": 0.004768186023293208,
+        "95% interval": [
+          -0.01386156031355998,
+          0.024812236509231655
+        ],
+        "Holm p": 1.0,
+        "measurable": false,
+        "practical": false
+      },
+      "F4": {
+        "gain": 0.00034169481370358024,
+        "95% interval": [
+          -0.018333542487626232,
+          0.017941252963988474
+        ],
+        "Holm p": 1.0,
+        "measurable": false,
+        "practical": false
+      },
+      "F2": {
+        "gain": -0.00057661858531044,
+        "95% interval": [
+          -0.027928079757367476,
+          0.025714662860996034
+        ],
+        "Holm p": 1.0,
+        "measurable": false,
+        "practical": false
+      }
+    },
+    "T3_vs_T1_common_mask": {
+      "difference": -0.0333398736050953,
+      "95% interval": [
+        -0.060190228374296224,
+        -0.00573354377925487
+      ]
+    }
+  },
+  "findings": [
+    "[Abstract, H1] F0 minus C0 = -0.053, 90% interval -0.107 to +0.015, margin \u00b10.02: equivalence NOT shown.",
+    "[Discussion, H2] F1 minus C0: +0.007 (95% -0.013 to +0.025), Holm p 1.000: no measurable gain",
+    "[Discussion, H2] F3 minus C0: +0.010 (95% -0.013 to +0.036), Holm p 1.000: no measurable gain",
+    "[Discussion, H2] F5 minus C0: +0.005 (95% -0.014 to +0.025), Holm p 1.000: no measurable gain",
+    "[Discussion, H2] F4 minus C0: +0.000 (95% -0.018 to +0.018), Holm p 1.000: no measurable gain",
+    "[Discussion, H2] F2 minus C0: -0.001 (95% -0.028 to +0.026), Holm p 1.000: no measurable gain",
+    "[H2 overall] no pre-registered fix gave a measurable thermal gain on this set.",
+    "[Abstract, colour side] SCOUT decoder and edge path with the same ResNet-34 encoder: -0.039 weed IoU (95% -0.056 to -0.022).",
+    "[Abstract, colour side] DINOv3 encoder instead of ResNet-34: +0.114 weed IoU (95% +0.085 to +0.142).",
+    "[Abstract, colour side] edge path: +0.000 weed IoU (95% -0.019 to +0.022).",
+    "[Thermal decoding] camera colour-bar decoding instead of hue: +0.001 weed IoU (95% -0.015 to +0.017).",
+    "[Next experiment, diagnostic] label-assisted instead of label-free alignment: -0.001 weed IoU (95% -0.015 to +0.013).",
+    "[Introduction, secondary] F0 minus C0, colour-failure photos (33): -0.020 (95% -0.059 to +0.017).",
+    "[Introduction, secondary] F5 minus C0, colour-failure photos (33): +0.002 (95% -0.026 to +0.024).",
+    "[Introduction, secondary] D1 minus C0, colour-failure photos (33): -0.004 (95% -0.048 to +0.021).",
+    "[T3 reference view] T3 minus T1 on a common mask in the colour view: -0.033 (95% -0.060 to -0.006).",
+    "[Alignment] plant pixels matched within 3 px: fixed 70%, label_assisted 75%, label_free 73%.",
+    "[Thermal mechanism] weed recall by half-width class, C0: 0.38, 0.45, 0.45, 0.47, 0.32.",
+    "[Thermal mechanism] weed recall by half-width class, F5: 0.36, 0.44, 0.43, 0.42, 0.31."
+  ]
+}
